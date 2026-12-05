@@ -1,0 +1,3 @@
+*.pdf binary
+data/Tweets.csv -whitespace
+*.md whitespace=-blank-at-eol

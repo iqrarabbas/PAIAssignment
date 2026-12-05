@@ -1,0 +1,13 @@
+{
+  "run_id": "73b8bb4f9480452b8bed2868f180fe8f",
+  "name": "LR_TFIDF_Variant_III",
+  "variant": "III",
+  "model_uri": "models:/m-2d94035e70304eb883c5caedda378c80",
+  "registry_name": "AirlineSentimentBestML",
+  "version": 2,
+  "validation_f1_macro": 0.7237246837764267,
+  "test_accuracy": 0.7976397084345713,
+  "test_f1_macro": 0.7455253926492865,
+  "model_input": "preprocessed text; use sentiment.clean_text first",
+  "typed_inference_verified": true
+}

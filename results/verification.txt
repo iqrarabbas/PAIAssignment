@@ -1,0 +1,4 @@
+PASS: 26 ML runs and 3 BERT runs match saved predictions.
+PASS: no duplicate-text split overlap; champion chosen using validation only.
+PASS: local and MLflow-registered models reproduce all selected-model test predictions.
+PASS: notebook is valid, fully executed, and has no error outputs.

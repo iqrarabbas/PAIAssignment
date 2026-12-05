@@ -1,0 +1,13 @@
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+.cache/
+mlflow.db*
+mlartifacts/
+mlruns/
+models/
+*.log
+data/nltk_data/
+.jupyter/
+submission.zip
+results/BERT_Variant_III_smoke/

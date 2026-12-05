@@ -1,0 +1,13 @@
+{
+  "source_rows": 14640,
+  "used_rows": 14402,
+  "removed_rows": 238,
+  "conflicting_texts": 25,
+  "source_sha256": "ea94b23f41892b290dec3330bb8cf9cb6b8bc669eaae5f3a84c40f7b0de8f15e",
+  "class_counts": {
+    "negative": 9079,
+    "neutral": 3046,
+    "positive": 2277
+  },
+  "emoji_rows": 836
+}
